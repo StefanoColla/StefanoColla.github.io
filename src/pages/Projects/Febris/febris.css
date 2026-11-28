@@ -1,0 +1,793 @@
+/* =========================================
+   FEBRIS CASE STUDY
+========================================= */
+
+.febris-page {
+  --febris-surface: #17191e;
+  --febris-surface-light: #1d2027;
+  --febris-border: #292c34;
+}
+
+/* HERO */
+
+.febris-hero {
+  padding: 125px 0 0;
+  background:
+    radial-gradient(
+      ellipse at 80% 25%,
+      rgba(108, 140, 255, 0.12),
+      transparent 42%
+    ),
+    #101114;
+}
+
+.febris-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #9297a3;
+  font-size: 0.8rem;
+  transition: color 0.2s;
+}
+
+.febris-back-link:hover {
+  color: #6c8cff;
+}
+
+.febris-hero-content {
+  max-width: 850px;
+  padding: 110px 0 100px;
+}
+
+.febris-eyebrow {
+  color: #6c8cff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.febris-hero h1 {
+  margin: 25px 0 18px;
+  font-size: clamp(5rem, 13vw, 9rem);
+  line-height: 0.95;
+  font-weight: 800;
+  letter-spacing: -0.09em;
+}
+
+.febris-hero h1 span {
+  color: #6c8cff;
+}
+
+.febris-hero h2 {
+  max-width: 760px;
+  font-size: clamp(1.6rem, 4vw, 3rem);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+  line-height: 1.2;
+}
+
+.febris-hero-description {
+  max-width: 610px;
+  margin-top: 25px;
+  color: #9297a3;
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+.febris-hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 35px;
+}
+
+.febris-hero-tags > span {
+  padding: 8px 12px;
+  border: 1px solid #292c34;
+  border-radius: 4px;
+  color: #b5bac5;
+  font-size: 0.7rem;
+}
+
+.febris-hero-tags .febris-production-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #a3dfbd;
+  border-color: rgba(101, 201, 154, 0.25);
+}
+
+.febris-production-status span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #65c99a;
+}
+
+.febris-hero-footer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  padding: 25px 0;
+  border-top: 1px solid #292c34;
+}
+
+.febris-hero-footer div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.febris-hero-footer span {
+  color: #6c8cff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.febris-hero-footer strong {
+  color: #f1f2f4;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+/* SECTIONS */
+
+.febris-section {
+  padding: 105px 0;
+  background: #101114;
+}
+
+.febris-section-alt {
+  background: #14161a;
+}
+
+.febris-content-grid {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 65px;
+}
+
+.febris-section-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding-top: 10px;
+}
+
+.febris-section-label span {
+  color: #6c8cff;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.febris-section-label p {
+  color: #9297a3;
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.febris-section-body {
+  min-width: 0;
+}
+
+.febris-section-body > h2 {
+  max-width: 780px;
+  margin-bottom: 25px;
+  color: #f1f2f4;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 700;
+  letter-spacing: -0.065em;
+  line-height: 1.15;
+}
+
+.febris-section-body > p {
+  max-width: 760px;
+  margin-bottom: 18px;
+  color: #9297a3;
+  font-size: 0.92rem;
+  line-height: 1.9;
+}
+
+/* CONCEPTUAL VISUAL */
+
+.febris-visual-panel {
+  margin-top: 45px;
+  padding: 20px;
+  background: #17191e;
+  border: 1px solid #292c34;
+  border-radius: 8px;
+}
+
+.febris-visual-topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #292c34;
+}
+
+.febris-visual-topbar span {
+  color: #9297a3;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.febris-visual-topbar span:first-child {
+  color: #6c8cff;
+}
+
+.febris-visual-content {
+  min-height: 310px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  padding: 35px 10px;
+}
+
+.febris-document-visual {
+  width: min(100%, 310px);
+  min-height: 270px;
+  padding: 22px;
+  background: #eceef3;
+  color: #17191e;
+  border-radius: 3px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+}
+
+.febris-document-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+.febris-document-header svg {
+  font-size: 1.25rem;
+}
+
+.febris-document-line {
+  height: 6px;
+  margin-bottom: 12px;
+  background: #c9cdd6;
+  border-radius: 2px;
+}
+
+.febris-document-line.long {
+  width: 100%;
+}
+
+.febris-document-line.medium {
+  width: 70%;
+}
+
+.febris-document-line.short {
+  width: 45%;
+}
+
+.febris-document-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-top: 40px;
+}
+
+.febris-document-footer span {
+  color: #777e8c;
+  font-size: 0.48rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.febris-qr-placeholder {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  background: #d9dde6;
+  border: 1px solid #aeb4c0;
+}
+
+.febris-qr-placeholder svg {
+  color: #17191e;
+  font-size: 3.2rem;
+}
+
+.febris-visual-annotation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.febris-visual-annotation svg {
+  color: #6c8cff;
+  font-size: 2rem;
+}
+
+.febris-visual-annotation strong {
+  font-size: 0.9rem;
+}
+
+.febris-visual-annotation span {
+  max-width: 170px;
+  color: #9297a3;
+  font-size: 0.75rem;
+  line-height: 1.6;
+}
+
+.febris-visual-disclaimer {
+  margin-top: 12px;
+  color: #777e8c !important;
+  font-size: 0.7rem !important;
+  font-style: italic;
+}
+
+/* PROBLEM */
+
+.febris-problem-list {
+  margin-top: 35px;
+  border-top: 1px solid #292c34;
+}
+
+.febris-problem-list > div {
+  display: flex;
+  gap: 22px;
+  padding: 20px 0;
+  border-bottom: 1px solid #292c34;
+}
+
+.febris-problem-list span {
+  color: #6c8cff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.febris-problem-list p {
+  margin: 0;
+  color: #c1c5ce;
+  font-size: 0.85rem;
+}
+
+/* WORKFLOWS */
+
+.febris-workflows {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.febris-workflow-card {
+  padding: 28px;
+  background: #17191e;
+  border: 1px solid #292c34;
+  border-radius: 7px;
+}
+
+.febris-workflow-icon {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 25px;
+  color: #6c8cff;
+  background: rgba(108, 140, 255, 0.1);
+  border-radius: 6px;
+  font-size: 1.3rem;
+}
+
+.febris-workflow-card > span {
+  color: #6c8cff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.febris-workflow-card h3 {
+  margin: 10px 0 22px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.febris-workflow-card ol {
+  padding-left: 20px;
+}
+
+.febris-workflow-card li {
+  padding: 8px 0 8px 5px;
+  color: #9297a3;
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+/* ARCHITECTURE */
+
+.febris-architecture {
+  margin-top: 40px;
+  padding: 24px;
+  background: #101114;
+  border: 1px solid #292c34;
+  border-radius: 8px;
+}
+
+.febris-architecture-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #292c34;
+}
+
+.febris-architecture-heading span {
+  color: #9297a3;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.febris-architecture-heading span:first-child {
+  color: #6c8cff;
+}
+
+.febris-architecture-start {
+  max-width: 430px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 25px auto 0;
+  padding: 18px;
+  background: #1d2027;
+  border: 1px solid #363b49;
+  border-radius: 6px;
+}
+
+.febris-architecture-start > svg {
+  color: #6c8cff;
+  font-size: 1.5rem;
+}
+
+.febris-architecture-start div,
+.febris-architecture-node > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.febris-architecture-start strong,
+.febris-architecture-node h4 {
+  margin: 0;
+  color: #f1f2f4;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.febris-architecture-start span,
+.febris-architecture-node p {
+  margin: 0;
+  color: #9297a3;
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+
+.febris-architecture-connector {
+  min-height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #6c8cff;
+  font-size: 1.2rem;
+}
+
+.febris-architecture-node {
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  background: #17191e;
+  border: 1px solid #292c34;
+  border-radius: 6px;
+}
+
+.febris-architecture-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #6c8cff;
+  background: rgba(108, 140, 255, 0.1);
+  border-radius: 5px;
+  font-size: 1.15rem;
+}
+
+.febris-architecture-branches {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.febris-architecture-branch {
+  min-width: 0;
+  padding: 15px;
+  background: #14161a;
+  border: 1px solid #292c34;
+  border-radius: 6px;
+}
+
+.febris-architecture-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #292c34;
+  color: #9297a3;
+  font-size: 0.7rem;
+  line-height: 1.7;
+}
+
+.febris-architecture-note svg {
+  flex-shrink: 0;
+  color: #6c8cff;
+  font-size: 1rem;
+}
+
+/* DECISIONS */
+
+.febris-decisions {
+  margin-top: 40px;
+  border-top: 1px solid #292c34;
+}
+
+.febris-decision {
+  display: grid;
+  grid-template-columns: 55px 1fr;
+  gap: 20px;
+  padding: 25px 0;
+  border-bottom: 1px solid #292c34;
+}
+
+.febris-decision > span {
+  color: #6c8cff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.febris-decision h3 {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.febris-decision p {
+  max-width: 650px;
+  margin: 0;
+  color: #9297a3;
+  font-size: 0.82rem;
+  line-height: 1.8;
+}
+
+/* TECHNOLOGIES */
+
+.febris-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.febris-tech-list span {
+  padding: 11px 15px;
+  background: #17191e;
+  border: 1px solid #292c34;
+  border-radius: 5px;
+  color: #c1c5ce;
+  font-size: 0.8rem;
+}
+
+/* RESULTS */
+
+.febris-results {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 35px;
+}
+
+.febris-results > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px;
+  background: #17191e;
+  border: 1px solid #292c34;
+  border-radius: 6px;
+}
+
+.febris-results svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #65c99a;
+}
+
+.febris-results span {
+  color: #c1c5ce;
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+.febris-results-note {
+  margin-top: 25px;
+  font-size: 0.72rem !important;
+  font-style: italic;
+}
+
+/* CONFIDENTIALITY */
+
+.febris-confidentiality {
+  padding: 55px 0;
+  background: #17191e;
+  border-top: 1px solid #292c34;
+  border-bottom: 1px solid #292c34;
+}
+
+.febris-confidentiality .container {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+.febris-confidentiality-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #6c8cff;
+  background: rgba(108, 140, 255, 0.1);
+  border-radius: 6px;
+  font-size: 1.35rem;
+}
+
+.febris-confidentiality h2 {
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.febris-confidentiality p {
+  max-width: 750px;
+  margin: 0;
+  color: #9297a3;
+  font-size: 0.82rem;
+  line-height: 1.8;
+}
+
+/* NEXT PROJECT */
+
+.febris-next-project {
+  padding: 100px 0;
+  background: #101114;
+}
+
+.febris-next-project > .container > span {
+  color: #6c8cff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.febris-next-project h2 {
+  margin: 20px 0 30px;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: -0.06em;
+}
+
+.febris-next-project a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-right: 25px;
+  color: #6c8cff;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.febris-next-project a:hover {
+  color: #8ca4ff;
+}
+
+.febris-next-project .febris-contact-link {
+  color: #9297a3;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .febris-content-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .febris-section-label {
+    padding: 0;
+  }
+
+  .febris-hero-footer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .febris-hero {
+    padding-top: 95px;
+  }
+
+  .febris-hero-content {
+    padding: 85px 0 70px;
+  }
+
+  .febris-hero h1 {
+    font-size: 5rem;
+  }
+
+  .febris-hero h2 br {
+    display: none;
+  }
+
+  .febris-hero-footer {
+    gap: 25px 15px;
+  }
+
+  .febris-section {
+    padding: 75px 0;
+  }
+
+  .febris-visual-content {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .febris-visual-annotation {
+    align-items: center;
+    text-align: center;
+  }
+
+  .febris-workflows,
+  .febris-architecture-branches,
+  .febris-results {
+    grid-template-columns: 1fr;
+  }
+
+  .febris-architecture {
+    padding: 15px;
+  }
+
+  .febris-architecture-branch {
+    padding: 10px;
+  }
+
+  .febris-architecture-heading span:last-child {
+    text-align: right;
+  }
+
+  .febris-confidentiality .container {
+    flex-direction: column;
+  }
+
+  .febris-next-project {
+    padding: 75px 0;
+  }
+}
